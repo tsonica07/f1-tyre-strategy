@@ -1,0 +1,21 @@
+driver,position,sequence,stop_laps,n_stops
+VER,1,S-M-S,"17, 44",2
+NOR,2,S-M-S,"23, 47",2
+HAM,3,S-M-S,"16, 43",2
+RUS,4,S-M-H,"15, 36",2
+LEC,5,S-M-S,"24, 47",2
+SAI,6,S-M-H,"15, 36",2
+PIA,7,S-M-S,"21, 46",2
+PER,8,S-S-M-S,"13, 31, 49",3
+GAS,9,S-M-H,"14, 38",2
+OCO,10,S-M-H,"13, 37",2
+HUL,11,S-M-H,"12, 38",2
+ALO,12,S-M-H,"19, 45",2
+ZHO,13,S-M-H,"9, 41",2
+STR,14,S-M-H,"17, 37",2
+RIC,15,S-M-H,"16, 42",2
+BOT,16,S-S-H,"11, 28",2
+MAG,17,S-M-H,"10, 29",2
+ALB,18,M-S-S,"18, 43",2
+TSU,19,S-M-H-S,"9, 27, 44",3
+SAR,20,S-M-H,"14, 34",2
